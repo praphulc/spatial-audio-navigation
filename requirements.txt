@@ -1,0 +1,8 @@
+ultralytics
+torch
+torchvision
+timm
+opencv-python
+numpy
+pygame
+sounddevice
